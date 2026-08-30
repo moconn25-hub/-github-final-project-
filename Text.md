@@ -2,3 +2,4 @@ CONTRIBUTING.md
 CODE_OF_CONDUCT.md
 LICENSE
 README.md
+simple-interest.sh
